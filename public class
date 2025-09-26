@@ -1,0 +1,63 @@
+public class Main
+{
+    public static void main(String[] args) {
+        
+        // Arithmetic Operation 
+        // Variable num1,num2,num3,num4,num5,num6
+        byte num1 = 33;
+        byte num2 = 34;
+        byte num4 = 120;
+        byte num5 = 50;
+        int num3 = num1 + num2;     // the + is the Arithmetic Operator
+            System.out.println("Total: "+ num3);
+        int num6 = num4 - num5;     // the - is the Arithmetic Operator
+            System.out.println("Deducted: "+ num6);
+        
+        
+        // Assignment Operation -
+        // Variable ,money,money2
+        byte money = 125;
+        byte money2 = 2;
+          money -= 100 ;          // the -= is the Assignment Operator
+            System.out.println("Subtraction: "+ money);
+          money2 *= 2 ;        // the *= is the Assignment Operator
+            System.out.println("Multiple: "+ money2);
+       
+        
+        // Comparison Operation
+        // Variable digit1,digit2,digit3,digit4
+        byte digit1 = 6;
+        byte digit2 = 7;
+        byte digit3 = 6;
+        byte digit4 = 7;
+        
+        if (digit1 > digit2)  {     // the > is the Comparison Operator
+            System.out.println("Greater than");
+        } else {
+            System.out.println("Not Greater than");
+        }
+        if (digit3 < digit4)  {     // the < is the Comparison Operator
+            System.out.println("Less than");
+        } else {
+            System.out.println("Not Less than");
+        }
+        
+        
+        // Unary Operation
+        // Variables digit5,digit6
+        int digit5 = 9;
+        int digit6 = 2;
+        ++  digit5;                 // the ++ is the Unary Operator
+        --  digit6;                 // the -- is the Unary Operator
+            System.out.println("+ 1: "+ digit5);
+            System.out.println("- 1: "+ digit6);
+        
+        
+        // Shift Operation
+        // Variables number1,number2
+        int number1 = 67 << 3;      // the << is the shift Operator
+        int number2 = 34 >> 2;      // the >> is the shift Operator
+            System.out.println("67 << 54 is "+ number1);
+            System.out.println("23 >> 76 is "+ number2);
+    }
+}
